@@ -1,21 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "0YMVgTsXZXA=",
+  "dgSpecHash": "y0oAAxLrMSI=",
   "success": true,
   "projectFilePath": "C:\\Users\\bisu4\\OneDrive\\문서\\GitHub\\HYUN\\GemRushArena\\GemRushServer\\GemRushServer.csproj",
-  "expectedPackageFiles": [
-    "C:\\Users\\bisu4\\.nuget\\packages\\dnsclient\\1.6.1\\dnsclient.1.6.1.nupkg.sha512",
-    "C:\\Users\\bisu4\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
-    "C:\\Users\\bisu4\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",
-    "C:\\Users\\bisu4\\.nuget\\packages\\mongodb.bson\\3.14.1\\mongodb.bson.3.14.1.nupkg.sha512",
-    "C:\\Users\\bisu4\\.nuget\\packages\\mongodb.driver\\3.14.1\\mongodb.driver.3.14.1.nupkg.sha512",
-    "C:\\Users\\bisu4\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512",
-    "C:\\Users\\bisu4\\.nuget\\packages\\respite\\3.5.0\\respite.3.5.0.nupkg.sha512",
-    "C:\\Users\\bisu4\\.nuget\\packages\\sharpcompress\\0.48.1\\sharpcompress.0.48.1.nupkg.sha512",
-    "C:\\Users\\bisu4\\.nuget\\packages\\snappier\\1.3.1\\snappier.1.3.1.nupkg.sha512",
-    "C:\\Users\\bisu4\\.nuget\\packages\\stackexchange.redis\\3.5.0\\stackexchange.redis.3.5.0.nupkg.sha512",
-    "C:\\Users\\bisu4\\.nuget\\packages\\system.io.hashing\\10.0.13\\system.io.hashing.10.0.13.nupkg.sha512",
-    "C:\\Users\\bisu4\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512"
-  ],
+  "expectedPackageFiles": [],
   "logs": []
 }
