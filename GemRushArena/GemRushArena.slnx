@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GemRushClient/GemRushClient.csproj" />
+  <Project Path="GemRushServer/GemRushServer.csproj" />
+</Solution>
